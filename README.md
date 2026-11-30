@@ -126,4 +126,4 @@ Keep new skills to this shape. A rule about what a good question, competency or 
 
 ## License
 
-[MIT](LICENSE)
+Proprietary. Copyright (c) 2026 Team Theory. All rights reserved. Use requires a Team Theory subscription; see [LICENSE](LICENSE).
