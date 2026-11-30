@@ -1,6 +1,6 @@
 ---
 name: talent-brain
-description: Sets up a Talent Partner Brain in the user's Claude Cowork project — a self-maintaining wiki of every company, seat, executive and search in their portfolio, fed on a schedule from their meetings, email and documents. Interviews the user briefly about their firm and where their information lives, seeds it from Team Theory, then builds it. Use when the user runs /human-capital:talent-brain, or asks to set up a brain, a talent wiki, a portfolio memory, or to have Claude "remember everything about my portfolio".
+description: Sets up a Talent Partner Brain in the user's Claude Cowork project — a self-maintaining wiki of every company, seat, executive and search in their portfolio, fed on a schedule from their meetings, email and documents. Interviews the user briefly about their firm and where their information lives, seeds it from Team Theory, then builds it. Use when the user runs /teamtheory:talent-brain, or asks to set up a brain, a talent wiki, a portfolio memory, or to have Claude "remember everything about my portfolio".
 user-invocable: true
 ---
 
@@ -12,7 +12,7 @@ This skill is plumbing: it checks the workspace, collects the inputs, hands over
 
 ## 1. Check the workspace
 
-- If this is not a Cowork project with a folder you can read and write, tell the user to create a project called **Talent Partner Brain** from scratch, give it a folder, and run `/human-capital:talent-brain` there. Stop.
+- If this is not a Cowork project with a folder you can read and write, tell the user to create a project called **Talent Partner Brain** from scratch, give it a folder, and run `/teamtheory:talent-brain` there. Stop.
 - If `BRAIN.md` already exists in the folder, the brain is built. Offer to run its `start` skill instead. Stop.
 - List which connectors are connected, by category (`~~meeting transcripts`, `~~email`, `~~cloud storage`, calendar). Say which of the brain's feeds each one will power.
 

@@ -1,6 +1,6 @@
 ---
 name: reference-check
-description: Recipe that produces a structured reference call guide for a candidate: who to call and what to ask. Use when the user runs /human-capital:reference-check, or asks for references, a reference plan, reference questions or back-channel checks.
+description: Recipe that produces a structured reference call guide for a candidate: who to call and what to ask. Use when the user runs /teamtheory:reference-check, or asks for references, a reference plan, reference questions or back-channel checks.
 user-invocable: true
 ---
 
@@ -19,7 +19,7 @@ Run the five steps in [recipe.md](../../reference/recipe.md) with the values bel
 | References | `~~ATS` (the candidate), the user | Names, relationships and contact details of the references |
 | Resume | `~~ATS` (the candidate), `~~cloud storage` | The candidate's resume |
 
-The target is **required**. If none exists, offer to run `role-target` first.
+The target is **required**. If none exists, offer to run `target` first.
 
 ## Destinations
 

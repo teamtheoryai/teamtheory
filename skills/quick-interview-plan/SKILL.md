@@ -1,6 +1,6 @@
 ---
 name: quick-interview-plan
-description: Recipe that produces a focused interview plan for one interviewer and one candidate, fast. Use when the user runs /human-capital:quick-interview-plan, or says "prep me for my interview with", "quick interview plan", "what should I ask".
+description: Recipe that produces a focused interview plan for one interviewer and one candidate, fast. Use when the user runs /teamtheory:quick-interview-plan, or says "prep me for my interview with", "quick interview plan", "what should I ask".
 user-invocable: true
 ---
 

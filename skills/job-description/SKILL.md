@@ -1,6 +1,6 @@
 ---
 name: job-description
-description: Recipe that produces a job description from a role target and posts it to the ATS. Use when the user runs /human-capital:job-description, or asks to write, draft or rewrite a job description or job posting.
+description: Recipe that produces a job description from a role target and posts it to the ATS. Use when the user runs /teamtheory:job-description, or asks to write, draft or rewrite a job description or job posting.
 user-invocable: true
 ---
 
@@ -18,7 +18,7 @@ Run the five steps in [recipe.md](../../reference/recipe.md) with the values bel
 | Company context | `~~company data`, `~~CRM` | Ownership, stage, size, industry, deal and value-creation notes |
 | Existing posting | `~~ATS` (the job) | The current posting, if one exists |
 
-The target is **required**. If none exists, offer to run `role-target` first.
+The target is **required**. If none exists, offer to run `target` first.
 
 ## Destinations
 

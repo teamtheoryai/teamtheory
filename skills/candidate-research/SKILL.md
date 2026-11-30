@@ -1,6 +1,6 @@
 ---
 name: candidate-research
-description: Recipe that produces a cited background research report on an executive candidate: career history and each company's performance during their tenure. Use when the user runs /human-capital:candidate-research, or asks to research, background or look into a candidate or sitting executive.
+description: Recipe that produces a cited background research report on an executive candidate: career history and each company's performance during their tenure. Use when the user runs /teamtheory:candidate-research, or asks to research, background or look into a candidate or sitting executive.
 user-invocable: true
 ---
 

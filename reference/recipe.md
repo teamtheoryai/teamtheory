@@ -4,6 +4,8 @@ Every skill in this plugin runs these five steps. A skill fills in the blanks: i
 
 Tool names are the Team Theory MCP tools. Your client may prefix them (e.g. `mcp__team-theory__…`). If the Team Theory tools are missing, stop and tell the user to connect `https://app.teamtheory.ai/mcp`.
 
+Before step 1, orient the user in one sentence: what you will pull, that you will build the deliverable with Team Theory, and that nothing is saved, pushed or shared until they say so. The user's words after the slash command name the role, candidate or company; use them as the request.
+
 ## 1. Load the method
 
 1. `get_custom_instructions`. Apply the result to every later step.

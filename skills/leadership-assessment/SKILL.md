@@ -1,6 +1,6 @@
 ---
 name: leadership-assessment
-description: Recipe that produces an evidence-based leadership assessment of a candidate or sitting executive against a scorecard, from interview transcripts, resume and assessments. Use when the user runs /human-capital:leadership-assessment, or asks to assess, evaluate or write up a candidate or executive against a target.
+description: Recipe that produces an evidence-based leadership assessment of a candidate or sitting executive against a scorecard, from interview transcripts, resume and assessments. Use when the user runs /teamtheory:leadership-assessment, or asks to assess, evaluate or write up a candidate or executive against a target.
 user-invocable: true
 ---
 

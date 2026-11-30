@@ -1,4 +1,4 @@
-# Human Capital Plugin
+# Human Capital Plugin by Team Theory
 
 A [Team Theory](https://teamtheory.ai) plugin for Claude Cowork and Claude Code, bringing Team Theory's human capital methodology into your hiring workflows.
 
@@ -12,20 +12,20 @@ Each recipe pulls the inputs from your connected tools, has Team Theory supply t
 
 | Stage | Recipe | Slash command | Delivers |
 |---|---|---|---|
-| Role definition | Role target | `/human-capital:target` | The scorecard: mission, outcomes, competencies |
-| Role definition | Job description | `/human-capital:job-description` | A posting built from the target; pushed to the ATS on a yes |
-| Assessment | Screening interview | `/human-capital:screening-interview` | A one-page screening guide for the long list |
-| Assessment | Quick interview plan | `/human-capital:quick-interview-plan` | A one-page plan for one interviewer and one candidate |
-| Assessment | Deep-dive interview | `/human-capital:deep-dive-interview` | A career-walk interview guide |
-| Assessment | Divide & Conquer interview plan | `/human-capital:interview-plan` | An **interactive** artifact: one tab per interviewer with questions, notes and scoring; one kit per interviewer in the ATS |
-| Assessment | Candidate research | `/human-capital:candidate-research` | A cited background report on a candidate's career and companies |
-| Decision | Quote finder and ranker | `/human-capital:quote-ranking` | Every relevant verbatim quote, ranked and mapped to the scorecard |
-| Decision | Leadership assessment | `/human-capital:leadership-assessment` | An evidence-based assessment against the target |
-| Process | Reference check | `/human-capital:reference-check` | Who to call and what to ask each reference |
-| Decision | Underwriting memo | `/human-capital:underwriting-memo` | A one-page memo on a candidate for the deal team |
-| Process | Candidate closing | `/human-capital:candidate-closing` | A closing strategy, actions and draft messages |
-| Post-hire | Portfolio talent review | `/human-capital:portfolio-talent-review` | An **interactive dashboard** of the firm's portfolio ratings, risks and trends, every value traceable to its source |
-| Setup | Talent Partner Brain | `/human-capital:talent-brain` | A self-maintaining wiki of every company, seat, executive and search in the portfolio, inside the user's Cowork project, seeded from Team Theory and fed on a schedule from their meetings, email and documents |
+| Role definition | Role target | `/teamtheory:target` | The scorecard: mission, outcomes, competencies |
+| Role definition | Job description | `/teamtheory:job-description` | A posting built from the target; pushed to the ATS on a yes |
+| Assessment | Screening interview | `/teamtheory:screening-interview` | A one-page screening guide for the long list |
+| Assessment | Quick interview plan | `/teamtheory:quick-interview-plan` | A one-page plan for one interviewer and one candidate |
+| Assessment | Deep-dive interview | `/teamtheory:deep-dive-interview` | A career-walk interview guide |
+| Assessment | Divide & Conquer interview plan | `/teamtheory:interview-plan` | An **interactive** artifact: one tab per interviewer with questions, notes and scoring; one kit per interviewer in the ATS |
+| Assessment | Candidate research | `/teamtheory:candidate-research` | A cited background report on a candidate's career and companies |
+| Decision | Quote finder and ranker | `/teamtheory:quote-ranking` | Every relevant verbatim quote, ranked and mapped to the scorecard |
+| Decision | Leadership assessment | `/teamtheory:leadership-assessment` | An evidence-based assessment against the target |
+| Process | Reference check | `/teamtheory:reference-check` | Who to call and what to ask each reference |
+| Decision | Underwriting memo | `/teamtheory:underwriting-memo` | A one-page memo on a candidate for the deal team |
+| Process | Candidate closing | `/teamtheory:candidate-closing` | A closing strategy, actions and draft messages |
+| Post-hire | Portfolio talent review | `/teamtheory:portfolio-talent-review` | An **interactive dashboard** of the firm's portfolio ratings, risks and trends, every value traceable to its source |
+| Setup | Talent Partner Brain | `/teamtheory:talent-brain` | A self-maintaining wiki of every company, seat, executive and search in the portfolio, inside the user's Cowork project, seeded from Team Theory and fed on a schedule from their meetings, email and documents |
 
 
 General talent questions (Team Theory's General Advice workflow) go to the orchestrator, which answers from the methodology.
@@ -63,12 +63,12 @@ These are native Claude integrations — no MCP connector install needed. They'r
 ## Quick Start
 
 1. Install the plugin:
-   - **Claude Code:** `/plugin marketplace add teamtheoryai/team-theory`, then `/plugin install human-capital@human-capital`
+   - **Claude Code:** `/plugin marketplace add teamtheoryai/teamtheory`, then `/plugin install teamtheory@teamtheory`
    - **Cowork:** add this repository as a plugin
 2. Sign in to Team Theory when prompted, and connect any optional platforms you use
-3. Run `/human-capital:target` with the role, and point Claude at the JD or intake call if you have one
-4. Run `/human-capital:interview-plan` to split the target across your interview panel
-5. Run `/human-capital:underwriting-memo` once the candidate has been interviewed and referenced, or any recipe in the table above
+3. Run `/teamtheory:target` with the role, and point Claude at the JD or intake call if you have one
+4. Run `/teamtheory:interview-plan` to split the target across your interview panel
+5. Run `/teamtheory:underwriting-memo` once the candidate has been interviewed and referenced, or any recipe in the table above
 6. Say yes when Claude offers to push a result to your ATS, drive or channel — nothing is pushed, posted or shared without your explicit yes
 
 You can also just ask in plain words — "build a scorecard for the CFO role", "split the interviews across four people" — and the right workflow starts.
@@ -83,7 +83,6 @@ You can also just ask in plain words — "build a scorecard for the CFO role", "
 ├── CONNECTORS.md                    # Connector categories and ~~placeholders
 ├── agents/
 │   └── orchestrator.md              # Routes requests across recipes, connectors and Team Theory
-├── commands/                        # Short aliases: target, interview-plan, underwriting-memo
 ├── reference/
 │   ├── recipe.md                    # The five steps every recipe runs
 │   ├── jobs-to-be-done.md           # What a PE talent partner uses the plugin for
@@ -91,8 +90,8 @@ You can also just ask in plain words — "build a scorecard for the CFO role", "
 │   ├── methodology-map.md           # What Team Theory's methodology covers, and how to query it
 │   └── memory-and-documents.md      # Reading and writing the firm's documents, records and memory
 └── skills/                          # One recipe per Team Theory workflow
-    ├── role-target/  job-description/  screening-interview/  quick-interview-plan/
-    ├── deep-dive-interview/  divide-and-conquer/  candidate-research/  quote-ranking/
+    ├── target/  job-description/  screening-interview/  quick-interview-plan/
+    ├── deep-dive-interview/  interview-plan/  candidate-research/  quote-ranking/
     ├── leadership-assessment/  reference-check/  underwriting-memo/  candidate-closing/
     ├── portfolio-talent-review/
     └── talent-brain/                # Sets up the Talent Partner Brain: SKILL.md, the project instructions, the build spec
@@ -119,8 +118,6 @@ Keep new skills to this shape. A rule about what a good question, competency or 
 
 **Team Theory as the record.** Recipes read the firm's memory (`get_organization_memory`) before they write, read whole documents with `get_document` rather than search fragments, and write records only with an explicit yes. Tools to save documents and add memories are on Team Theory's roadmap; the recipes check for them on every run and use them when they appear.
 
-**Commands** are short aliases for the three original recipes. Every other recipe is invoked by its skill name.
-
 **Design decisions:**
 - Tool-agnostic — skills refer to connector categories (`~~ATS`, `~~meeting transcripts`…), so any tool in a category works
 - Grounded, not generated — every deliverable is built from the Team Theory workflow and the user's own sources
@@ -129,4 +126,4 @@ Keep new skills to this shape. A rule about what a good question, competency or 
 
 ## License
 
-[MIT](LICENSE)
+Proprietary. Copyright (c) 2026 Team Theory. All rights reserved. Use requires a Team Theory subscription; see [LICENSE](LICENSE).

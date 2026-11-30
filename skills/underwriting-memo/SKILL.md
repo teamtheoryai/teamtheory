@@ -1,7 +1,7 @@
 ---
 name: underwriting-memo
-description: Recipe that produces a one-page candidate underwriting memo for a private-equity deal-partner audience from the candidate's interview transcripts, references, resume and scorecard. Use when the user runs /human-capital:underwriting-memo, says "underwriting memo", "write up this candidate for the deal team", "candidate memo".
-user-invocable: false
+description: Recipe that produces a one-page candidate underwriting memo for a private-equity deal-partner audience from the candidate's interview transcripts, references, resume and scorecard. Use when the user runs /teamtheory:underwriting-memo, says "underwriting memo", "write up this candidate for the deal team", "candidate memo".
+user-invocable: true
 ---
 
 # Recipe: candidate underwriting memo

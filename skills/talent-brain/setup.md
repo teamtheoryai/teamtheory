@@ -28,7 +28,7 @@ Each answer depends on something I learned months ago in a meeting, a reference 
 
 The brain is my unstructured memory. Team Theory is my firm's structured record and the source of hiring method. They work together:
 
-- **Method comes from Team Theory.** Scorecards, interview plans, assessments, references, memos and reviews follow Team Theory's workflows through the Human Capital plugin. The brain never writes its own hiring method. `wiki/playbooks/` holds only my firm's own templates and preferences.
+- **Method comes from Team Theory.** Scorecards, interview plans, assessments, references, memos and reviews follow Team Theory's workflows through the Human Capital Plugin by Team Theory. The brain never writes its own hiring method. `wiki/playbooks/` holds only my firm's own templates and preferences.
 - **Records start in Team Theory.** Read Team Theory's companies, seats, people and searches before writing those pages, and cite it as a source with the date read.
 - **Fields match.** Company and seat pages use Team Theory's fields (official name, platform or add-on, fund, acquired and exit dates, seat, occupant, start and end), so what I learn can move into Team Theory without re-keying.
 - **Writing back.** When the Team Theory connector offers a tool to add a person, a role, a document or a memory, offer to send the confirmed fact there, and do it only when I say yes.
@@ -146,8 +146,8 @@ Every one works the same way:
 
 | Brain skill | Runs | Files back to |
 |---|---|---|
-| scorecard | `role-target` | Search and seat pages |
-| interview-plan | `divide-and-conquer` (`quick-interview-plan` for a single interviewer) | Search page |
+| scorecard | `target` | Search and seat pages |
+| interview-plan | `interview-plan` (`quick-interview-plan` for a single interviewer) | Search page |
 | assessment-memo | `leadership-assessment`; `underwriting-memo` when the deal team asks | Person page, then the decision record. If we hire, it becomes the frozen view at hire. |
 | reference-check | `reference-check` | My call notes as confidential sources; then update the assessment memo |
 | talent-review | `portfolio-talent-review`, with the latest quarterly snapshot | Reviews |

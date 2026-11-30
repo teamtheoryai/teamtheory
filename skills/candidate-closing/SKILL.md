@@ -1,6 +1,6 @@
 ---
 name: candidate-closing
-description: Recipe that produces a strategy and materials for closing a chosen candidate. Use when the user runs /human-capital:candidate-closing, or asks how to close, sell or land a candidate, or handle a competing offer.
+description: Recipe that produces a strategy and materials for closing a chosen candidate. Use when the user runs /teamtheory:candidate-closing, or asks how to close, sell or land a candidate, or handle a competing offer.
 user-invocable: true
 ---
 

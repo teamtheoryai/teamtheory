@@ -1,7 +1,7 @@
 ---
-name: divide-and-conquer
-description: Recipe that produces a Divide & Conquer interview plan from a scorecard as an interactive interview artifact, one guide per interviewer, and pushes it to the ATS. Use when the user runs /human-capital:interview-plan, says "divide and conquer", "interview plan", "split the interviews across the panel", or wants interview guides for multiple interviewers.
-user-invocable: false
+name: interview-plan
+description: Recipe that produces a Divide & Conquer interview plan from a scorecard as an interactive interview artifact, one guide per interviewer, and pushes it to the ATS. Use when the user runs /teamtheory:interview-plan, says "divide and conquer", "interview plan", "split the interviews across the panel", or wants interview guides for multiple interviewers.
+user-invocable: true
 ---
 
 # Recipe: Divide & Conquer interview plan
@@ -20,7 +20,7 @@ Run the five steps in [recipe.md](../../reference/recipe.md) with the values bel
 | Candidate pool | `~~talent intelligence` | Backgrounds of holders of comparable roles, to prefill the candidate-experience question |
 | Interview panel | `~~ATS` | The interviewers on the job, if set |
 
-The target is **required**. If none exists, offer to run `role-target` first. Ask the workflow's setup questions in one message, prefilled from the inputs, and wait for the answers before writing.
+The target is **required**. If none exists, offer to run `target` first. Ask the workflow's setup questions in one message, prefilled from the inputs, and wait for the answers before writing.
 
 ## Destinations
 

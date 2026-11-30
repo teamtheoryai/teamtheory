@@ -1,5 +1,5 @@
 {
-  "name": "human-capital",
+  "name": "teamtheory",
   "owner": {
     "name": "Team Theory"
   },
@@ -8,8 +8,8 @@
   },
   "plugins": [
     {
-      "name": "human-capital",
-      "displayName": "Human Capital",
+      "name": "teamtheory",
+      "displayName": "Human Capital Plugin by Team Theory",
       "source": "./",
       "description": "Human capital recipes powered by Team Theory: role target, job description, interview plans (including an interactive Divide & Conquer artifact), candidate research, leadership assessment, references, underwriting memo, closing, and a portfolio talent review dashboard."
     }

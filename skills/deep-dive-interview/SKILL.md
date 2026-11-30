@@ -1,6 +1,6 @@
 ---
 name: deep-dive-interview
-description: Recipe that produces a comprehensive behavioral interview guide for a long chronological interview. Use when the user runs /human-capital:deep-dive-interview, or asks for a deep-dive, chronological, career-walk or Topgrading-style interview guide.
+description: Recipe that produces a comprehensive behavioral interview guide for a long chronological interview. Use when the user runs /teamtheory:deep-dive-interview, or asks for a deep-dive, chronological, career-walk or Topgrading-style interview guide.
 user-invocable: true
 ---
 
@@ -19,7 +19,7 @@ Run the five steps in [recipe.md](../../reference/recipe.md) with the values bel
 | Prior assessment | Team Theory `list_documents` / `get_document`, `~~cloud storage` | Any earlier assessment of the candidate |
 | Candidate record | Team Theory `list_people` / `get_person` | What the firm already holds on the candidate |
 
-The target is **required**. If none exists, offer to run `role-target` first.
+The target is **required**. If none exists, offer to run `target` first.
 
 ## Destinations
 
