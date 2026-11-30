@@ -10,7 +10,12 @@ Before step 1, orient the user in one sentence: what you will pull, that you wil
 
 1. `get_custom_instructions`. Apply the result to every later step.
 2. `get_organization_memory` with `companyName` set to the company the request is about. Treat the cards as standing facts about the firm.
-3. `get_workflow` with the skill's workflow id. If `get_workflow` lists a workflow shared in the firm the request concerns for the same deliverable, use that one instead.
+3. `get_workflow` with the skill's workflow id. Its description lists the user's own workflows, each marked as shared in a firm or as the user's own, and either "follows" a Team Theory workflow id or "not linked to Team Theory methodology". Pick one, in this order:
+   1. One that follows this skill's workflow id and is shared in the firm the request concerns. A workflow shared in one firm never applies to another firm's company.
+   2. One that follows this skill's workflow id and is the user's own.
+   3. Team Theory's workflow.
+
+   If more than one workflow ties at the first step that matches, ask the user which to use, once. A "not linked" workflow is used only when the user names it or says yes to it: if its name suggests this deliverable, ask once. Call `get_workflow` again with the id you picked, and tell the user in one line which workflow you are following. Use that id in every later step, including the check in section 4.
 4. `read_methodology` for every item on the workflow's reading list, in order, every part of every page.
 
 ## 2. Fetch the inputs
@@ -31,7 +36,7 @@ Every artifact ends with a **Sources** section (each input, its location and dat
 
 ## 4. Check it
 
-`check_methodology_trace` with the workflow id and the full draft. Fix everything it reports and run it again until it returns PASS.
+`check_methodology_trace` with the id of the workflow you followed and the full draft. Fix everything it reports and run it again until it returns PASS. A "not linked" workflow has no Team Theory standards to check against: say so in one line and skip this step.
 
 ## 5. Offer destinations
 
