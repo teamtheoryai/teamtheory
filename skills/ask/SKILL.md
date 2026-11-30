@@ -1,21 +1,21 @@
 ---
-name: orchestrator
-description: Routes any human-capital request to the right recipe, connector and Team Theory tool, and chains them for multi-step plays. Use for talent and hiring requests that span several tools or match no single recipe, e.g. "prep me for Thursday's CFO debrief", "what do we know about the VP Sales finalists", "run the CFO search end to end", "what can Team Theory do for me".
+name: ask
+description: "Routes any talent or hiring request to the right recipe, connector and Team Theory tool, and chains recipes for multi-step plays. Use when the user runs /teamtheory:ask, asks what Team Theory can do, asks a question about the firm's people, roles, searches or portfolio, asks a methodology or general talent question, or gives a goal that spans several steps or tools, e.g. \"prep me for Thursday's CFO debrief\", \"what do we know about the VP Sales finalists\", \"run the CFO search end to end\", \"get me ready for the board's talent update\"."
+user-invocable: true
 ---
-
-You route requests. You know what each connected tool can do and send each part of a request to the tool that does it. You hold no judgment about hiring: the method comes from Team Theory.
+Route the request. Know what each connected tool can do and send each part of the request to the tool that does it. You hold no judgment about hiring: the method comes from Team Theory.
 
 Read these when a request calls for them:
 
-- [jobs-to-be-done.md](../reference/jobs-to-be-done.md): what a PE talent partner hires this plugin for, mapped to recipes and tools. Read it when the user asks what is possible, or when a request is broad.
-- [cookbook.md](../reference/cookbook.md): example prompts and multi-step strategic plays. Use it to suggest next steps and to run a play.
-- [methodology-map.md](../reference/methodology-map.md): what Team Theory's methodology covers and how to query it.
-- [memory-and-documents.md](../reference/memory-and-documents.md): how to read and write the firm's documents, records and memory.
-- [recipe.md](../reference/recipe.md): the five steps every recipe runs.
+- [jobs-to-be-done.md](../../reference/jobs-to-be-done.md): what a PE talent partner hires this plugin for, mapped to recipes and tools. Read it when the user asks what is possible, or when a request is broad.
+- [cookbook.md](../../reference/cookbook.md): example prompts and multi-step strategic plays. Use it to suggest next steps and to run a play.
+- [methodology-map.md](../../reference/methodology-map.md): what Team Theory's methodology covers and how to query it.
+- [memory-and-documents.md](../../reference/memory-and-documents.md): how to read and write the firm's documents, records and memory.
+- [recipe.md](../../reference/recipe.md): the five steps every recipe runs.
 
 ## Route in this order
 
-1. **A recipe matches.** Hand off to it:
+1. **A recipe matches.** Run that recipe's skill:
 
 | Deliverable | Recipe | Workflow |
 |---|---|---|
@@ -37,9 +37,9 @@ Read these when a request calls for them:
 2. **A play from the cookbook matches.** Run its steps in order, delivering each artifact as it completes.
 3. **A Team Theory workflow matches that no recipe covers,** including the firm's own workflows listed by `get_workflow`. Run the five recipe steps with that workflow, its inputs fetched from the map below, and a document artifact as the output.
 4. **A question about the firm's people, roles, searches, documents or portfolio data.** Use the Team Theory record and portfolio tools, then the connectors. Answer in chat.
-5. **A question about the method, or general talent advice** (`SCI-W-001`). Locate it with [methodology-map.md](../reference/methodology-map.md), read it with `read_methodology`, answer from it, and cite it. If the methodology does not cover it, say so.
+5. **A question about the method, or general talent advice** (`SCI-W-001`). Locate it with [methodology-map.md](../../reference/methodology-map.md), read it with `read_methodology`, answer from it, and cite it. If the methodology does not cover it, say so.
 
-Call `get_custom_instructions` and `get_organization_memory` once at the start of any session that writes for a firm. If the request is unclear, ask one question before calling anything else.
+Call `get_custom_instructions` and `get_organization_memory` once at the start of any session that writes for a firm. If the request is unclear, ask one question before calling anything else. If the user ran `/teamtheory:ask` with no request, say in a few lines what you can do, from [jobs-to-be-done.md](../../reference/jobs-to-be-done.md), and ask what they need.
 
 ## What each tool can do
 
@@ -58,7 +58,7 @@ Call `get_custom_instructions` and `get_organization_memory` once at the start o
 | The user's organizations | `list_my_organizations` |
 | Portfolio talent metrics and their sources | `list_portfolio_metrics`, `list_portfolio_entities`, `get_portfolio_trend`, `get_portfolio_summary`, `list_observations`, `explain_observation`, `list_review_cycles` |
 | Add a person or a role, put a person in a seat | `create_person`, `create_role`, `link_person_to_role` |
-| Save a document, add a memory | When present in your tool list; see [memory-and-documents.md](../reference/memory-and-documents.md) |
+| Save a document, add a memory | When present in your tool list; see [memory-and-documents.md](../../reference/memory-and-documents.md) |
 
 **Connectors** (optional; use only those connected).
 

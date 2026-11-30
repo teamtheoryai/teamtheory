@@ -25,12 +25,13 @@ Each recipe pulls the inputs from your connected tools, has Team Theory supply t
 | Decision | Underwriting memo | `/teamtheory:underwriting-memo` | A one-page memo on a candidate for the deal team |
 | Process | Candidate closing | `/teamtheory:candidate-closing` | A closing strategy, actions and draft messages |
 | Post-hire | Portfolio talent review | `/teamtheory:portfolio-talent-review` | An **interactive dashboard** of the firm's portfolio ratings, risks and trends, every value traceable to its source |
+| Any | Ask | `/teamtheory:ask` | Routes any talent request to the right recipe or tool, answers methodology and portfolio questions, and runs multi-step plays |
 | Setup | Talent Partner Brain | `/teamtheory:talent-brain` | A self-maintaining wiki of every company, seat, executive and search in the portfolio, inside the user's Cowork project, seeded from Team Theory and fed on a schedule from their meetings, email and documents |
 
 
-General talent questions (Team Theory's General Advice workflow) go to the orchestrator, which answers from the methodology.
+General talent questions (Team Theory's General Advice workflow) go to `ask`, which answers from the methodology.
 
-You can also just ask in plain words, or describe a bigger goal ("run the CFO search end to end", "get me ready for the board's talent update"): the **orchestrator** subagent routes it and chains the recipes. See the [cookbook](reference/cookbook.md) for prompts and plays.
+You can also just ask in plain words, or describe a bigger goal ("run the CFO search end to end", "get me ready for the board's talent update"): the `ask` skill routes it and chains the recipes. Claude applies it on its own when a request fits; type `/teamtheory:ask` to be sure it runs. See the [cookbook](reference/cookbook.md) for prompts and plays.
 
 ## MCP Connectors
 
@@ -81,8 +82,6 @@ You can also just ask in plain words — "build a scorecard for the CFO role", "
 │   └── marketplace.json             # Lets this repo be added as a marketplace
 ├── .mcp.json                        # MCP server connections
 ├── CONNECTORS.md                    # Connector categories and ~~placeholders
-├── agents/
-│   └── orchestrator.md              # Routes requests across recipes, connectors and Team Theory
 ├── reference/
 │   ├── recipe.md                    # The five steps every recipe runs
 │   ├── jobs-to-be-done.md           # What a PE talent partner uses the plugin for
@@ -94,6 +93,7 @@ You can also just ask in plain words — "build a scorecard for the CFO role", "
     ├── deep-dive-interview/  interview-plan/  candidate-research/  quote-ranking/
     ├── leadership-assessment/  reference-check/  underwriting-memo/  candidate-closing/
     ├── portfolio-talent-review/
+    ├── ask/                         # Routes requests across recipes, connectors and Team Theory
     └── talent-brain/                # Sets up the Talent Partner Brain: SKILL.md, the project instructions, the build spec
 ```
 
@@ -108,13 +108,13 @@ Every skill in this plugin is a recipe, in the sense Zapier uses the word. **A s
 
 The steps every recipe shares (load the method, fetch, produce, check with `check_methodology_trace`, offer destinations) live once in [reference/recipe.md](reference/recipe.md). A skill file holds only its workflow id, inputs table, destinations table and output format.
 
-**To add a recipe:** copy any skill folder, set the workflow id, fill the three tables and the output format, and add a row to the orchestrator's routing table.
+**To add a recipe:** copy any skill folder, set the workflow id, fill the three tables and the output format, and add a row to the routing table in `skills/ask/SKILL.md`.
 
 Keep new skills to this shape. A rule about what a good question, competency or memo is belongs in Team Theory's methodology, not in a skill: written there, it reaches every recipe and the Team Theory app at once, and improves with each methodology release. Written in a skill, it is a second copy that drifts.
 
-**The orchestrator** (`agents/orchestrator.md`) is a subagent that routes requests: it holds the map of what each connector and each Team Theory tool can do, hands off to a recipe when one matches, runs multi-step plays from the cookbook, and otherwise loads the matching Team Theory workflow. Like the recipes, it holds no judgment of its own. When you add a recipe or a connector, add it to the orchestrator's map.
+**`ask`** (`skills/ask/SKILL.md`) is the skill that routes requests: it holds the map of what each connector and each Team Theory tool can do, hands off to a recipe when one matches, runs multi-step plays from the cookbook, and otherwise loads the matching Team Theory workflow. Like the recipes, it holds no judgment of its own. When you add a recipe or a connector, add it to `ask`'s map. It is a skill, not a subagent: Claude chat ignores plugin agents, and in Cowork Claude did not delegate to one unprompted, while a skill runs in the conversation, where it can ask the user questions.
 
-**The reference files** give the orchestrator and the recipes their orientation: the jobs a PE talent partner does, a cookbook of prompts and plays, a map of what Team Theory's methodology covers and how to query it, and how to read and write the firm's documents and memory. They describe what exists and where to find it; they hold no method.
+**The reference files** give `ask` and the recipes their orientation: the jobs a PE talent partner does, a cookbook of prompts and plays, a map of what Team Theory's methodology covers and how to query it, and how to read and write the firm's documents and memory. They describe what exists and where to find it; they hold no method.
 
 **Team Theory as the record.** Recipes read the firm's memory (`get_organization_memory`) before they write, read whole documents with `get_document` rather than search fragments, and write records only with an explicit yes. Tools to save documents and add memories are on Team Theory's roadmap; the recipes check for them on every run and use them when they appear.
 
