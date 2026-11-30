@@ -30,7 +30,7 @@ Fetch what the skill's inputs table lists, from sources that are connected. Skip
 
 ## 3. Produce the artifact
 
-Carry out the workflow's steps with the inputs. In chat, report one line per step (e.g. "Reading the three interview transcripts."). Keep drafts and working notes out of chat. Produce the result in the skill's **Output format**. In chat, say one line and where the artifact is.
+Carry out the workflow's steps with the inputs. In chat, report one line per step (e.g. "Reading the three interview transcripts."). Keep drafts and working notes out of chat. Produce the result in the skill's **Output format**. That format sets the presentation: the kind of artifact, the header, interactive parts and how sources are cited. The deliverable's structure (its sections, labels, numbering, tables and length) comes from the workflow and its instructions; where the two disagree, the workflow wins. In chat, say one line and where the artifact is.
 
 Every artifact ends with a **Sources** section (each input, its location and date) and a **Methodology trace** in the form `get_workflow` specifies.
 

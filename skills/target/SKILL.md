@@ -35,7 +35,5 @@ If the user pointed to nothing, ask once for the role title, the company, and wh
 
 - A document artifact.
 - Header block: role title, company, date, and the inputs used.
-- The sections the workflow specifies, in its order, each under its own heading.
-- Outcomes and competencies as tables, one row per item, with its ID (`R1`, `CC1`…) in the first column.
-- One to two pages before Sources and Methodology trace.
+- The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Ends with **Sources** and **Methodology trace**.

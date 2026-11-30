@@ -33,7 +33,5 @@ The target is **required**. If none exists, offer to run `target` first.
 
 - A document artifact.
 - Header block: candidate, role, interview length, the inputs used.
-- One section per career period from the resume, newest last, each with its questions numbered and follow-ups as bullets.
-- A closing section for questions that span the career.
-- A scoring table at the end: one row per facet, with columns for rating and evidence.
+- The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Ends with **Sources** and **Methodology trace**.

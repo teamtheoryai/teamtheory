@@ -31,8 +31,7 @@ Ask once for the role and the candidate if neither is given.
 
 ## Output format
 
-- A document artifact, one page.
+- A document artifact.
 - Header block: candidate, role, interview length, the inputs used.
-- Numbered questions in the order to ask them, each with its follow-ups as bullets.
-- A scoring table at the end: one row per facet, with columns for rating and evidence.
+- The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Ends with **Sources** and **Methodology trace**.

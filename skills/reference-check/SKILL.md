@@ -33,7 +33,5 @@ The target is **required**. If none exists, offer to run `target` first.
 
 - A document artifact.
 - Header block: candidate, role, date, the inputs used.
-- A table of references to call: name, relationship, period worked together, the facets each is placed to speak to.
-- One call guide per reference: numbered questions, follow-ups as bullets, and space for notes.
-- A closing table: one row per facet, with a column per reference for what each said.
+- The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Ends with **Sources** and **Methodology trace**.
