@@ -146,8 +146,8 @@ Every one works the same way:
 
 | Brain skill | Runs | Files back to |
 |---|---|---|
-| scorecard | `role-target` | Search and seat pages |
-| interview-plan | `divide-and-conquer` (`quick-interview-plan` for a single interviewer) | Search page |
+| scorecard | `target` | Search and seat pages |
+| interview-plan | `interview-plan` (`quick-interview-plan` for a single interviewer) | Search page |
 | assessment-memo | `leadership-assessment`; `underwriting-memo` when the deal team asks | Person page, then the decision record. If we hire, it becomes the frozen view at hire. |
 | reference-check | `reference-check` | My call notes as confidential sources; then update the assessment memo |
 | talent-review | `portfolio-talent-review`, with the latest quarterly snapshot | Reviews |

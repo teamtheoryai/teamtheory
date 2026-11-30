@@ -19,7 +19,7 @@ Run the five steps in [recipe.md](../../reference/recipe.md) with the values bel
 | References | `~~ATS` (the candidate), the user | Names, relationships and contact details of the references |
 | Resume | `~~ATS` (the candidate), `~~cloud storage` | The candidate's resume |
 
-The target is **required**. If none exists, offer to run `role-target` first.
+The target is **required**. If none exists, offer to run `target` first.
 
 ## Destinations
 

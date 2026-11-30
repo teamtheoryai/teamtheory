@@ -19,12 +19,12 @@ Read these when a request calls for them:
 
 | Deliverable | Recipe | Workflow |
 |---|---|---|
-| Role target (scorecard) | `role-target` | `SCI-W-006` |
+| Role target (scorecard) | `target` | `SCI-W-006` |
 | Job description | `job-description` | `SCI-W-010` |
 | Screening interview guide | `screening-interview` | `SCI-W-008` |
 | Quick interview plan | `quick-interview-plan` | `SCI-W-002` |
 | Deep-dive interview guide | `deep-dive-interview` | `SCI-W-003` |
-| Divide & Conquer interview plan (interactive) | `divide-and-conquer` | `SCI-W-004` |
+| Divide & Conquer interview plan (interactive) | `interview-plan` | `SCI-W-004` |
 | Candidate background research | `candidate-research` | `SCI-W-014` |
 | Ranked quotes from transcripts | `quote-ranking` | `SCI-W-013` |
 | Leadership assessment | `leadership-assessment` | `SCI-W-005` |

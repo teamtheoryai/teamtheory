@@ -18,7 +18,7 @@ Run the five steps in [recipe.md](../../reference/recipe.md) with the values bel
 | Company context | `~~company data`, `~~CRM` | Ownership, stage, size, industry, deal and value-creation notes |
 | Existing posting | `~~ATS` (the job) | The current posting, if one exists |
 
-The target is **required**. If none exists, offer to run `role-target` first.
+The target is **required**. If none exists, offer to run `target` first.
 
 ## Destinations
 

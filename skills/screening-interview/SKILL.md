@@ -17,7 +17,7 @@ Run the five steps in [recipe.md](../../reference/recipe.md) with the values bel
 | Target (scorecard) | This conversation, `~~cloud storage`, `~~ATS` (the job), Team Theory `list_documents` / `get_document`, `search_portfolio_knowledge` | The target for the role |
 | Job | `~~ATS` | The job and its stages |
 
-The target is **required**. If none exists, offer to run `role-target` first.
+The target is **required**. If none exists, offer to run `target` first.
 
 ## Destinations
 

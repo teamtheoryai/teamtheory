@@ -83,7 +83,6 @@ You can also just ask in plain words — "build a scorecard for the CFO role", "
 ├── CONNECTORS.md                    # Connector categories and ~~placeholders
 ├── agents/
 │   └── orchestrator.md              # Routes requests across recipes, connectors and Team Theory
-├── commands/                        # Short aliases: target, interview-plan, underwriting-memo
 ├── reference/
 │   ├── recipe.md                    # The five steps every recipe runs
 │   ├── jobs-to-be-done.md           # What a PE talent partner uses the plugin for
@@ -91,8 +90,8 @@ You can also just ask in plain words — "build a scorecard for the CFO role", "
 │   ├── methodology-map.md           # What Team Theory's methodology covers, and how to query it
 │   └── memory-and-documents.md      # Reading and writing the firm's documents, records and memory
 └── skills/                          # One recipe per Team Theory workflow
-    ├── role-target/  job-description/  screening-interview/  quick-interview-plan/
-    ├── deep-dive-interview/  divide-and-conquer/  candidate-research/  quote-ranking/
+    ├── target/  job-description/  screening-interview/  quick-interview-plan/
+    ├── deep-dive-interview/  interview-plan/  candidate-research/  quote-ranking/
     ├── leadership-assessment/  reference-check/  underwriting-memo/  candidate-closing/
     ├── portfolio-talent-review/
     └── talent-brain/                # Sets up the Talent Partner Brain: SKILL.md, the project instructions, the build spec
@@ -118,8 +117,6 @@ Keep new skills to this shape. A rule about what a good question, competency or 
 **The reference files** give the orchestrator and the recipes their orientation: the jobs a PE talent partner does, a cookbook of prompts and plays, a map of what Team Theory's methodology covers and how to query it, and how to read and write the firm's documents and memory. They describe what exists and where to find it; they hold no method.
 
 **Team Theory as the record.** Recipes read the firm's memory (`get_organization_memory`) before they write, read whole documents with `get_document` rather than search fragments, and write records only with an explicit yes. Tools to save documents and add memories are on Team Theory's roadmap; the recipes check for them on every run and use them when they appear.
-
-**Commands** are short aliases for the three original recipes. Every other recipe is invoked by its skill name.
 
 **Design decisions:**
 - Tool-agnostic — skills refer to connector categories (`~~ATS`, `~~meeting transcripts`…), so any tool in a category works

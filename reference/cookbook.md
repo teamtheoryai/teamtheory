@@ -6,10 +6,10 @@ Example prompts, and the strategic plays Team Theory can run for a PE talent par
 
 | Prompt | Runs |
 |---|---|
-| "Build a target for a CFO at our industrial distributor, from Tuesday's intake call in Granola." | `role-target` |
+| "Build a target for a CFO at our industrial distributor, from Tuesday's intake call in Granola." | `target` |
 | "Turn the CFO target into a job description and post it on the Ashby job." | `job-description` |
 | "Give me a 30-minute screening guide for the CFO long list." | `screening-interview` |
-| "Split the CFO target across four interviewers and add the kits in Ashby." | `divide-and-conquer` |
+| "Split the CFO target across four interviewers and add the kits in Ashby." | `interview-plan` |
 | "I have 45 minutes with the VP Sales finalist tomorrow. Prep me." | `quick-interview-plan` |
 | "Research the CEO candidate's track record at each company she ran." | `candidate-research` |
 | "Pull every quote on how the CFO finalist handled a missed quarter, from the three interviews in Metaview." | `quote-ranking` |
@@ -31,7 +31,7 @@ Each play chains recipes and tools. Run the steps in order, confirm with the use
 
 ### 1. Hundred-day leadership read on a new platform
 1. `get_organization_memory` and `list_roles` for the company: who sits where.
-2. For each C-suite seat with interview or diligence material: `leadership-assessment` against a target built with `role-target` from the value-creation plan.
+2. For each C-suite seat with interview or diligence material: `leadership-assessment` against a target built with `target` from the value-creation plan.
 3. `portfolio-talent-review` for the company: which seats are a fit for the plan, which need support, which need a change.
 
 ### 2. Portfolio bench check before an exit window
@@ -40,10 +40,10 @@ Each play chains recipes and tools. Run the steps in order, confirm with the use
 3. `portfolio-talent-review` as a dashboard filtered to those companies, with a succession column per critical seat.
 
 ### 3. Run a C-suite search end to end
-1. `role-target` from the intake call.
+1. `target` from the intake call.
 2. `job-description`, posted to the ATS on a yes.
 3. `screening-interview` for the long list.
-4. `divide-and-conquer` for the finalist panel, kits pushed to the ATS.
+4. `interview-plan` for the finalist panel, kits pushed to the ATS.
 5. `quote-ranking`, then `leadership-assessment`, per finalist.
 6. `reference-check` for the preferred finalist.
 7. `underwriting-memo` for the deal team.
@@ -62,6 +62,6 @@ Each play chains recipes and tools. Run the steps in order, confirm with the use
 4. Deliver the comparison as an artifact. On a yes, and when a memory tool is present, add what the firm learned as memory cards.
 
 ### 6. Arm a portfolio company to hire on its own
-1. `role-target` with the portfolio company's CEO for their open seat.
-2. `divide-and-conquer` for their panel, as the interactive artifact each interviewer uses live.
+1. `target` with the portfolio company's CEO for their open seat.
+2. `interview-plan` for their panel, as the interactive artifact each interviewer uses live.
 3. `reference-check` for their finalist. The CEO runs the process; the talent partner reviews the artifacts.

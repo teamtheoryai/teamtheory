@@ -9,10 +9,10 @@ The talent partner typically covers twenty or more portfolio companies with litt
 | **Pre-deal** | Read the management team of a target before the price is set | `leadership-assessment`, `underwriting-memo` | Diligence notes from `~~cloud storage`; management interviews from `~~meeting transcripts`; `~~company data` for the company; methodology: human capital due diligence (`SCI-P-006`) |
 | **Pre-deal** | Research a sitting executive's track record | `candidate-research` | `~~talent intelligence`, `~~company data`, web research |
 | **Post-close** | Decide which seats to change in the first hundred days | `portfolio-talent-review` | `list_roles`, `list_people`, `get_person`; the value-creation plan from `~~cloud storage` |
-| **Search** | Define a seat by the results it must deliver | `role-target` | Intake call from `~~meeting transcripts`; `~~company data`, `~~CRM` |
+| **Search** | Define a seat by the results it must deliver | `target` | Intake call from `~~meeting transcripts`; `~~company data`, `~~CRM` |
 | **Search** | Write a job description that attracts the right pool | `job-description` | The target; `~~ATS` to post |
 | **Search** | Screen a long list fast and consistently | `screening-interview` | The target; the job in `~~ATS` |
-| **Search** | Run a panel where each interviewer covers different ground | `divide-and-conquer` | The target; the panel from `~~ATS`; one kit per interviewer back to `~~ATS` |
+| **Search** | Run a panel where each interviewer covers different ground | `interview-plan` | The target; the panel from `~~ATS`; one kit per interviewer back to `~~ATS` |
 | **Search** | Prepare a single interviewer quickly, or for a long deep-dive | `quick-interview-plan`, `deep-dive-interview` | The target; the candidate's resume from `~~ATS` |
 | **Search** | Track what open searches exist and where they stand | (orchestrator) | `list_searches`, `list_roles`; the jobs in `~~ATS` |
 | **Decision** | Pull the evidence on a candidate out of hours of transcripts | `quote-ranking` | Transcripts from `~~meeting transcripts` |
