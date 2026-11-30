@@ -1,6 +1,6 @@
 ---
 name: portfolio-talent-review
-description: Recipe that maps a firm's portfolio talent data from Team Theory into a dashboard artifact: leadership ratings, risks and trends across companies and seats, with every value traceable to its source. Use when the user runs /human-capital:portfolio-talent-review, or asks for a portfolio talent review, a talent dashboard, a bench or succession view, or how the portfolio's leadership is rated.
+description: Recipe that maps a firm's portfolio talent data from Team Theory into a dashboard artifact: leadership ratings, risks and trends across companies and seats, with every value traceable to its source. Use when the user runs /teamtheory:portfolio-talent-review, or asks for a portfolio talent review, a talent dashboard, a bench or succession view, or how the portfolio's leadership is rated.
 user-invocable: true
 ---
 

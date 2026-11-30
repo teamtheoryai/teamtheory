@@ -1,6 +1,6 @@
 ---
 name: screening-interview
-description: Recipe that produces a short screening interview guide for a long list of candidates. Use when the user runs /human-capital:screening-interview, or asks for a screening guide, phone screen, first-round or prospector interview.
+description: Recipe that produces a short screening interview guide for a long list of candidates. Use when the user runs /teamtheory:screening-interview, or asks for a screening guide, phone screen, first-round or prospector interview.
 user-invocable: true
 ---
 

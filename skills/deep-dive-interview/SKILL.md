@@ -1,6 +1,6 @@
 ---
 name: deep-dive-interview
-description: Recipe that produces a comprehensive behavioral interview guide for a long chronological interview. Use when the user runs /human-capital:deep-dive-interview, or asks for a deep-dive, chronological, career-walk or Topgrading-style interview guide.
+description: Recipe that produces a comprehensive behavioral interview guide for a long chronological interview. Use when the user runs /teamtheory:deep-dive-interview, or asks for a deep-dive, chronological, career-walk or Topgrading-style interview guide.
 user-invocable: true
 ---
 

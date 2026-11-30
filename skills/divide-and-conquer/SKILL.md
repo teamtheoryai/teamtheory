@@ -1,6 +1,6 @@
 ---
 name: divide-and-conquer
-description: Recipe that produces a Divide & Conquer interview plan from a scorecard as an interactive interview artifact, one guide per interviewer, and pushes it to the ATS. Use when the user runs /human-capital:interview-plan, says "divide and conquer", "interview plan", "split the interviews across the panel", or wants interview guides for multiple interviewers.
+description: Recipe that produces a Divide & Conquer interview plan from a scorecard as an interactive interview artifact, one guide per interviewer, and pushes it to the ATS. Use when the user runs /teamtheory:interview-plan, says "divide and conquer", "interview plan", "split the interviews across the panel", or wants interview guides for multiple interviewers.
 user-invocable: false
 ---
 

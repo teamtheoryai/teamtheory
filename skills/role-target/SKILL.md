@@ -1,6 +1,6 @@
 ---
 name: role-target
-description: Recipe that produces a role target (Team Theory scorecard) from a job description, intake-call transcript, or role context. Use when the user runs /human-capital:target, says "create a target", "build a scorecard", "define the role", or shares a JD / intake call and wants the role defined.
+description: Recipe that produces a role target (Team Theory scorecard) from a job description, intake-call transcript, or role context. Use when the user runs /teamtheory:target, says "create a target", "build a scorecard", "define the role", or shares a JD / intake call and wants the role defined.
 user-invocable: false
 ---
 

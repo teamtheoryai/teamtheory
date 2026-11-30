@@ -1,6 +1,6 @@
 ---
 name: quote-ranking
-description: Recipe that pulls every relevant verbatim quote on a topic from interview transcripts and ranks them, mapped to the scorecard, with no scoring or recommendation. Use when the user runs /human-capital:quote-ranking, or asks to find quotes, pull evidence, or see what a candidate said about a topic.
+description: Recipe that pulls every relevant verbatim quote on a topic from interview transcripts and ranks them, mapped to the scorecard, with no scoring or recommendation. Use when the user runs /teamtheory:quote-ranking, or asks to find quotes, pull evidence, or see what a candidate said about a topic.
 user-invocable: true
 ---
 

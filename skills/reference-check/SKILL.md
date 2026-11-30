@@ -1,6 +1,6 @@
 ---
 name: reference-check
-description: Recipe that produces a structured reference call guide for a candidate: who to call and what to ask. Use when the user runs /human-capital:reference-check, or asks for references, a reference plan, reference questions or back-channel checks.
+description: Recipe that produces a structured reference call guide for a candidate: who to call and what to ask. Use when the user runs /teamtheory:reference-check, or asks for references, a reference plan, reference questions or back-channel checks.
 user-invocable: true
 ---
 

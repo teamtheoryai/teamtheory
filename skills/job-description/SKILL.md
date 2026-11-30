@@ -1,6 +1,6 @@
 ---
 name: job-description
-description: Recipe that produces a job description from a role target and posts it to the ATS. Use when the user runs /human-capital:job-description, or asks to write, draft or rewrite a job description or job posting.
+description: Recipe that produces a job description from a role target and posts it to the ATS. Use when the user runs /teamtheory:job-description, or asks to write, draft or rewrite a job description or job posting.
 user-invocable: true
 ---
 
