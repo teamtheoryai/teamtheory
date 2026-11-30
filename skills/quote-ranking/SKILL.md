@@ -32,7 +32,7 @@ The transcripts are **required**. Read each one in full.
 
 - A document artifact.
 - Header block: candidate, role, topic, the transcripts used.
-- One section per scorecard facet (or per topic), each a table of quotes in rank order: rank, verbatim quote, source transcript and timestamp.
+- The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins. Each quote carries its source transcript and timestamp.
 - Quotes verbatim, never paraphrased.
 - No ratings and no recommendation.
 - Ends with **Sources** and **Methodology trace**.

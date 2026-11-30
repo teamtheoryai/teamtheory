@@ -34,7 +34,6 @@ Ask once for the candidate's full name and current company if not given. Web sea
 
 - A document artifact.
 - Header block: candidate, role being considered for, date, the sources used.
-- A career timeline table: one row per role, with company, title, dates.
-- The sections the workflow specifies, in its order, one subsection per company in the timeline.
+- The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Every factual claim carries a numbered citation; the Sources section lists each citation with its link and access date.
 - Ends with **Sources** and **Methodology trace**.

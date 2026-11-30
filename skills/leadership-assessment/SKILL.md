@@ -34,7 +34,6 @@ The target and at least one transcript are **required**. Read each transcript in
 
 - A document artifact.
 - Header block: candidate, role, company, date, the inputs used.
-- The sections the workflow specifies, in its order, each under its own heading.
-- A summary table near the top: one row per facet, with its rating and a one-line evidence note.
+- The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Every supporting quote verbatim, with its source transcript and timestamp.
 - Ends with **Sources** and **Methodology trace**.
