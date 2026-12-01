@@ -8,6 +8,7 @@ The talent partner typically covers twenty or more portfolio companies with litt
 |---|---|---|---|
 | **Pre-deal** | Read the management team of a target before the price is set | `leadership-assessment`, `underwriting-memo` | Diligence notes from `~~cloud storage`; management interviews from `~~meeting transcripts`; `~~company data` for the company; methodology: human capital due diligence (`SCI-P-006`) |
 | **Pre-deal** | Diagnose the organization of a target from an organizational review | `organizational-diagnostic` | The organizational scorecard and review notes from `~~cloud storage` or `~~meeting transcripts`; methodology: human capital due diligence (`SCI-P-006`) |
+| **Pre-deal** | Read a sitting executive through their colleagues' eyes | `360-feedback` | 360 interview notes, the role's target and any deep-dive notes |
 | **Pre-deal** | Research a sitting executive's track record | `candidate-research` | `~~talent intelligence`, `~~company data`, web research |
 | **Post-close** | Decide which seats to change in the first hundred days | `portfolio-talent-review` | `list_roles`, `list_people`, `get_person`; the value-creation plan from `~~cloud storage` |
 | **Search** | Define a seat by the results it must deliver | `target` | Intake call from `~~meeting transcripts`; `~~company data`, `~~CRM` |
@@ -23,6 +24,7 @@ The talent partner typically covers twenty or more portfolio companies with litt
 | **Offer** | Close the candidate the firm wants | `candidate-closing` | Assessment, interview notes; `~~email` to draft |
 | **Hold** | Review every leadership team across the portfolio | `portfolio-talent-review` | Portfolio metrics, review cycles and observations from Team Theory |
 | **Hold** | Give a portfolio company's CEO a read of their organization, or the deal team a post-close one | `organizational-diagnostic` | The organizational scorecard and review notes |
+| **Hold** | Give an executive developmental 360 feedback, or their boss an evaluative read | `360-feedback` | 360 interview notes, the target, any deep-dive notes |
 | **Hold** | Find the companies with a thin bench or a retention risk | `portfolio-talent-review` | `get_portfolio_summary`, `list_observations` |
 | **Hold** | Explain where a rating came from before a board meeting | `ask` | `list_observations`, `explain_observation`, `list_review_cycles` |
 | **Hold** | Plan succession for critical seats | `portfolio-talent-review` | Portfolio metrics; methodology: succession planning (`SCI-F-013`) |

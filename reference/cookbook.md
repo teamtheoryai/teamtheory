@@ -18,6 +18,7 @@ Example prompts, and the strategic plays Team Theory can run for a PE talent par
 | "Write the underwriting memo on the CFO finalist for the deal team." | `underwriting-memo` |
 | "The CFO finalist has a competing offer. Build the closing plan." | `candidate-closing` |
 | "Write the organizational diagnostic for our software platform from the org review notes in Drive, for the deal team." | `organizational-diagnostic` |
+| "Write up the CFO's 360 for the CFO, from the eight interviews in Granola and the deep dive." | `360-feedback` |
 | "Show me the portfolio talent review as a dashboard." | `portfolio-talent-review` |
 | "Which executives are at retention risk, and who rated them?" | `list_observations`, `explain_observation` |
 | "How has CEO rating moved across the portfolio over the last four reviews?" | `get_portfolio_trend` |
