@@ -10,8 +10,8 @@ Team Theory's methodology (tt-science) is a released, versioned library of hirin
 | **Frameworks** (`SCI-F-001`–`018`) | The named models the method uses | `list_methodology` with `frameworks/`; read by id |
 | **SOPs** (`SCI-P-001`–`006`) | Runnable procedures | Read by id |
 | **Specifications** (`SCI-A-001`–`007`) | What a deliverable must contain | Read by id |
-| **Instructions** (`SCI-I-001`–`016`) | The text the agent follows for one piece of work | Reached through a workflow's reading list |
-| **Workflows** (`SCI-W-001`–`014`) | The deliverables, step by step | `get_workflow` |
+| **Instructions** (`SCI-I-001`–`017`) | The text the agent follows for one piece of work | Reached through a workflow's reading list |
+| **Workflows** (`SCI-W-001`–`015`) | The deliverables, step by step | `get_workflow` |
 | **Question banks** | Over 1,300 behavioral questions by C-suite function (13), by competency, by interview stage, plus washout and development probes | `list_methodology` with `question-banks/` |
 | **Science** | The research evidence base, with evidence-strength ratings | `list_methodology` with `science/` |
 | **Psychometrics** | Reference pages for common instruments | `list_methodology` with `psychometrics/` |

@@ -1,7 +1,7 @@
 {
   "name": "teamtheory",
   "displayName": "Human Capital Plugin by Team Theory",
-  "version": "0.8.2",
+  "version": "0.9.0",
   "description": "Human capital recipes powered by Team Theory: one recipe per Team Theory workflow, from role target to portfolio talent review, plus `ask`, which routes any talent request across your connectors and Team Theory.",
   "author": {
     "name": "Team Theory",
@@ -14,6 +14,7 @@
     "human-capital",
     "interview-plan",
     "leadership-assessment",
+    "organizational-diagnostic",
     "portfolio-talent-review",
     "reference-check",
     "scorecard",

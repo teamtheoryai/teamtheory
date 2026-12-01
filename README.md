@@ -24,6 +24,7 @@ Each recipe pulls the inputs from your connected tools, has Team Theory supply t
 | Process | Reference check | `/teamtheory:reference-check` | Who to call and what to ask each reference |
 | Decision | Underwriting memo | `/teamtheory:underwriting-memo` | A one-page memo on a candidate for the deal team |
 | Process | Candidate closing | `/teamtheory:candidate-closing` | A closing strategy, actions and draft messages |
+| Diligence or hold | Organizational diagnostic | `/teamtheory:organizational-diagnostic` | A company's organization assessed as a whole: key strengths, key risks, the ratings and recommendations, for the investor or the leadership team |
 | Post-hire | Portfolio talent review | `/teamtheory:portfolio-talent-review` | An **interactive dashboard** of the firm's portfolio ratings, risks and trends, every value traceable to its source |
 | Any | Ask | `/teamtheory:ask` | Routes any talent request to the right recipe or tool, answers methodology and portfolio questions, and runs multi-step plays |
 | Setup | Talent Partner Brain | `/teamtheory:talent-brain` | A self-maintaining wiki of every company, seat, executive and search in the portfolio, inside the user's Cowork project, seeded from Team Theory and fed on a schedule from their meetings, email and documents |
@@ -92,7 +93,7 @@ You can also just ask in plain words — "build a scorecard for the CFO role", "
     ├── target/  job-description/  screening-interview/  quick-interview-plan/
     ├── deep-dive-interview/  interview-plan/  candidate-research/  quote-ranking/
     ├── leadership-assessment/  reference-check/  underwriting-memo/  candidate-closing/
-    ├── portfolio-talent-review/
+    ├── portfolio-talent-review/  organizational-diagnostic/
     ├── ask/                         # Routes requests across recipes, connectors and Team Theory
     └── talent-brain/                # Sets up the Talent Partner Brain: SKILL.md, the project instructions, the build spec
 ```
