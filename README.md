@@ -20,6 +20,7 @@ Each recipe pulls the inputs from your connected tools, has Team Theory supply t
 | Assessment | Divide & Conquer interview plan | `/teamtheory:interview-plan` | An **interactive** artifact: one tab per interviewer with questions, notes and scoring; one kit per interviewer in the ATS |
 | Assessment | Candidate research | `/teamtheory:candidate-research` | A cited background report on a candidate's career and companies |
 | Decision | Quote finder and ranker | `/teamtheory:quote-ranking` | Every relevant verbatim quote, ranked and mapped to the scorecard |
+| Decision | Hogan profile interpretation | `/teamtheory:hogan-interpretation` | A Hogan profile (HPI, HDS, MVPI) read against the role: exact scores, hypotheses, and the interview and reference questions to test them |
 | Decision | Leadership assessment | `/teamtheory:leadership-assessment` | An evidence-based assessment against the target |
 | Process | Reference check | `/teamtheory:reference-check` | Who to call and what to ask each reference |
 | Decision | Underwriting memo | `/teamtheory:underwriting-memo` | A one-page memo on a candidate for the deal team |
@@ -91,7 +92,7 @@ You can also just ask in plain words — "build a scorecard for the CFO role", "
 └── skills/                          # One recipe per Team Theory workflow
     ├── target/  job-description/  screening-interview/  quick-interview-plan/
     ├── deep-dive-interview/  interview-plan/  candidate-research/  quote-ranking/
-    ├── leadership-assessment/  reference-check/  underwriting-memo/  candidate-closing/
+    ├── hogan-interpretation/  leadership-assessment/  reference-check/  underwriting-memo/  candidate-closing/
     ├── portfolio-talent-review/
     ├── ask/                         # Routes requests across recipes, connectors and Team Theory
     └── talent-brain/                # Sets up the Talent Partner Brain: SKILL.md, the project instructions, the build spec
