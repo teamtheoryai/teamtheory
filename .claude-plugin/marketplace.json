@@ -11,7 +11,7 @@
       "name": "teamtheory",
       "displayName": "Human Capital Plugin by Team Theory",
       "source": "./",
-      "description": "Human capital recipes powered by Team Theory: role target, job description, interview plans (including an interactive Divide & Conquer artifact), candidate research, leadership assessment, references, underwriting memo, closing, and a portfolio talent review dashboard."
+      "description": "Human capital recipes powered by Team Theory: role target, job description, interview plans (including an interactive Divide & Conquer artifact), candidate research, leadership assessment, references, underwriting memo, closing, an organizational diagnostic, 360 feedback, and a portfolio talent review dashboard."
     }
   ]
 }

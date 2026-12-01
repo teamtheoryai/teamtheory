@@ -33,6 +33,8 @@ Read these when a request calls for them:
 | Candidate underwriting memo | `underwriting-memo` | `SCI-W-012` |
 | Candidate closing plan | `candidate-closing` | `SCI-W-009` |
 | Portfolio talent review (dashboard) | `portfolio-talent-review` | `SCI-W-011` |
+| Organizational diagnostic (a company's organization as a whole) | `organizational-diagnostic` | `SCI-W-016` |
+| 360 feedback report on one leader | `360-feedback` | `SCI-W-017` |
 | Set up a Talent Partner Brain (a self-maintaining portfolio wiki in the user's Cowork project) | `talent-brain` | — |
 
 2. **A play from the cookbook matches.** Run its steps in order, delivering each artifact as it completes.
