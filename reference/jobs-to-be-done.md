@@ -18,6 +18,7 @@ The talent partner typically covers twenty or more portfolio companies with litt
 | **Search** | Prepare a single interviewer quickly, or for a long deep-dive | `quick-interview-plan`, `deep-dive-interview` | The target; the candidate's resume from `~~ATS` |
 | **Search** | Track what open searches exist and where they stand | `ask` | `list_searches`, `list_roles`; the jobs in `~~ATS` |
 | **Decision** | Pull the evidence on a candidate out of hours of transcripts | `quote-ranking` | Transcripts from `~~meeting transcripts` |
+| **Decision** | Read a finalist's Hogan results against the role, without over-reading them | `hogan-interpretation` | Hogan reports from `~~cloud storage` or Team Theory; the target; methodology: psychometric interpretation (`SCI-F-016`) |
 | **Decision** | Assess a finalist against the target | `leadership-assessment` | Target, transcripts, resume, assessments |
 | **Decision** | Run references that can't be gamed | `reference-check` | Target, assessment; the references' details from `~~ATS` |
 | **Decision** | Put the case for a candidate to the deal partner | `underwriting-memo` | Target, transcripts, references, resume, assessments |

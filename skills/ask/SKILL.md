@@ -27,13 +27,14 @@ Read these when a request calls for them:
 | Divide & Conquer interview plan (interactive) | `interview-plan` | `SCI-W-004` |
 | Candidate background research | `candidate-research` | `SCI-W-014` |
 | Ranked quotes from transcripts | `quote-ranking` | `SCI-W-013` |
+| Hogan profile read (HPI, HDS, MVPI) against a role | `hogan-interpretation` | `SCI-W-015` |
 | Leadership assessment | `leadership-assessment` | `SCI-W-005` |
 | Reference call plan | `reference-check` | `SCI-W-007` |
 | Candidate underwriting memo | `underwriting-memo` | `SCI-W-012` |
 | Candidate closing plan | `candidate-closing` | `SCI-W-009` |
 | Portfolio talent review (dashboard) | `portfolio-talent-review` | `SCI-W-011` |
-| Organizational diagnostic (a company's organization as a whole) | `organizational-diagnostic` | `SCI-W-015` |
-| 360 feedback report on one leader | `360-feedback` | `SCI-W-016` |
+| Organizational diagnostic (a company's organization as a whole) | `organizational-diagnostic` | `SCI-W-016` |
+| 360 feedback report on one leader | `360-feedback` | `SCI-W-017` |
 | Set up a Talent Partner Brain (a self-maintaining portfolio wiki in the user's Cowork project) | `talent-brain` | — |
 
 2. **A play from the cookbook matches.** Run its steps in order, delivering each artifact as it completes.

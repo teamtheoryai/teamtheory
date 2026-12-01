@@ -13,6 +13,7 @@ Example prompts, and the strategic plays Team Theory can run for a PE talent par
 | "I have 45 minutes with the VP Sales finalist tomorrow. Prep me." | `quick-interview-plan` |
 | "Research the CEO candidate's track record at each company she ran." | `candidate-research` |
 | "Pull every quote on how the CFO finalist handled a missed quarter, from the three interviews in Metaview." | `quote-ranking` |
+| "What are the pros and watch-outs in the CFO finalist's Hogans for this role?" | `hogan-interpretation` |
 | "Assess the COO finalist against the target, from the interviews and the Hogan report." | `leadership-assessment` |
 | "Build the reference plan for the CFO finalist: who to call and what to ask." | `reference-check` |
 | "Write the underwriting memo on the CFO finalist for the deal team." | `underwriting-memo` |

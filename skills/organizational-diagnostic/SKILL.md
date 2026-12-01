@@ -8,7 +8,7 @@ user-invocable: true
 
 Run the five steps in [recipe.md](../../reference/recipe.md) with the values below. This skill holds no judgment: what to look for and what the deliverable must contain come from the Team Theory workflow.
 
-**Team Theory workflow:** `SCI-W-015` (Organizational Diagnostic).
+**Team Theory workflow:** `SCI-W-016` (Organizational Diagnostic).
 
 ## Inputs
 
