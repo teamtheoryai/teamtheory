@@ -29,7 +29,7 @@ The target is **required**. If none exists, offer to run `target` first.
 
 ## Output format
 
-- A document artifact, usable during a call.
+- A document, in the format chosen in the recipe's step 3 (suggested: Claude Doc or Markdown), usable during a call.
 - Header block: role, company, length of the screen, the target used.
 - The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Ends with **Sources** and **Methodology trace**.

@@ -30,7 +30,7 @@ The transcripts are **required**. Read each one in full.
 
 ## Output format
 
-- A document artifact.
+- A document, in the format chosen in the recipe's step 3 (suggested: Claude Doc or Markdown).
 - Header block: candidate, role, topic, the transcripts used.
 - The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins. Each quote carries its source transcript and timestamp.
 - Quotes verbatim, never paraphrased.

@@ -34,7 +34,7 @@ The Hogan reports are **required**. The role is **required** to read the profile
 
 ## Output format
 
-- A document artifact, or a chat answer when the user asks for a quick take ("a few words on each", "pros and watch-outs"). Both keep the workflow's disclaimer and score table.
+- A document, in the format chosen in the recipe's step 3 (suggested: Claude Doc or Markdown), or a chat answer when the user asks for a quick take ("a few words on each", "pros and watch-outs"). Both keep the workflow's disclaimer and score table.
 - Header block: person, role, company, date, the reports used (report type, date administered, norm).
 - The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Every score as printed in the report, with its report and page; values that cannot be read marked `[unreadable]`.

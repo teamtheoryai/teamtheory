@@ -32,7 +32,7 @@ Ask once for the candidate's full name and current company if not given. Web sea
 
 ## Output format
 
-- A document artifact.
+- A document, in the format chosen in the recipe's step 3 (suggested: Claude Doc or Markdown).
 - Header block: candidate, role being considered for, date, the sources used.
 - The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Every factual claim carries a numbered citation; the Sources section lists each citation with its link and access date.

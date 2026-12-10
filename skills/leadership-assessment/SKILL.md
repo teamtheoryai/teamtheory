@@ -32,7 +32,7 @@ The target and at least one transcript are **required**. Read each transcript in
 
 ## Output format
 
-- A document artifact.
+- A document, in the format chosen in the recipe's step 3 (suggested: Claude Doc or Markdown).
 - Header block: candidate, role, company, date, the inputs used.
 - The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Every supporting quote verbatim, with its source transcript and timestamp.

@@ -38,7 +38,7 @@ Read these when a request calls for them:
 | Set up a Talent Partner Brain (a self-maintaining portfolio wiki in the user's Cowork project) | `talent-brain` | — |
 
 2. **A play from the cookbook matches.** Run its steps in order, delivering each artifact as it completes.
-3. **A Team Theory workflow matches that no recipe covers,** including the firm's own workflows listed by `get_workflow`. Run the five recipe steps with that workflow, its inputs fetched from the map below, and a document artifact as the output.
+3. **A Team Theory workflow matches that no recipe covers,** including the firm's own workflows listed by `get_workflow`. Run the five recipe steps with that workflow, its inputs fetched from the map below, and a document as the output, in the format chosen in the recipe's step 3.
 4. **A question about the firm's people, roles, searches, documents or portfolio data.** Use the Team Theory record and portfolio tools, then the connectors. Answer in chat.
 5. **A question about the method, or general talent advice** (`SCI-W-001`). Locate it with [methodology-map.md](../../reference/methodology-map.md), read it with `read_methodology`, answer from it, and cite it. If the methodology does not cover it, say so.
 

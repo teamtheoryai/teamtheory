@@ -30,7 +30,15 @@ Fetch what the skill's inputs table lists, from sources that are connected. Skip
 
 ## 3. Produce the artifact
 
-Carry out the workflow's steps with the inputs. In chat, report one line per step (e.g. "Reading the three interview transcripts."). Keep drafts and working notes out of chat. Produce the result in the skill's **Output format**. That format sets the presentation: the kind of artifact, the header, interactive parts and how sources are cited. The deliverable's structure (its sections, labels, numbering, tables and length) comes from the workflow and its instructions; where the two disagree, the workflow wins. In chat, say one line and where the artifact is.
+**Choose the format first.** If the user has not named one, ask once, in the orientation line before step 1 so the work is not interrupted later, and list the options:
+
+1. **Claude Doc or Markdown** (the default): editable, and it stays in Claude.
+2. **Word (.docx)**: the usual format for sharing with a hiring team or a portfolio company.
+3. **Interactive**: a self-contained page with tabs, filters or live data, for a deliverable people work in rather than read.
+
+Name the skill's suggested format first. If the user gives no preference, use the suggested format, which is 1 unless the skill's **Output format** says otherwise. Keep the chosen format for the rest of the session. Never default to an interactive page for a document.
+
+Carry out the workflow's steps with the inputs. In chat, report one line per step (e.g. "Reading the three interview transcripts."). Keep drafts and working notes out of chat. Produce the result in the skill's **Output format**. That format sets the presentation: the suggested format, the header, interactive parts and how sources are cited. The deliverable's structure (its sections, labels, numbering, tables and length) comes from the workflow and its instructions; where the two disagree, the workflow wins. In chat, say one line and where the artifact is.
 
 Every artifact ends with a **Sources** section (each input, its location and date) and a **Methodology trace** in the form `get_workflow` specifies.
 

@@ -8,7 +8,7 @@ Team Theory turns that into a system. This plugin pulls the role context you alr
 
 ## Recipes
 
-Each recipe pulls the inputs from your connected tools, has Team Theory supply the method, produces the deliverable as an artifact, checks it against the methodology, and offers to push it where your team works. One recipe per Team Theory workflow.
+Each recipe pulls the inputs from your connected tools, has Team Theory supply the method, produces the deliverable in the format you choose (a Claude Doc or Markdown by default, Word, or an interactive page), checks it against the methodology, and offers to push it where your team works. One recipe per Team Theory workflow.
 
 | Stage | Recipe | Slash command | Delivers |
 |---|---|---|---|

@@ -30,7 +30,7 @@ The target is **required**. If none exists, offer to run `target` first.
 
 ## Output format
 
-- A document artifact, ready to paste into a job board.
+- A document, in the format chosen in the recipe's step 3 (suggested: Claude Doc or Markdown), ready to paste into a job board.
 - Header block (not part of the posting): role, company, date, the target used.
 - The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - No internal IDs (such as `O1` or `CC1`) and no methodology citations in the posting text; they go in Sources and Methodology trace below it.
