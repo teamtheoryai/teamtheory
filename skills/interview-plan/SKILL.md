@@ -33,7 +33,7 @@ The target is **required**. If none exists, offer to run `target` first. Ask the
 
 ## Output format
 
-- An **interactive artifact**: one self-contained HTML file with no external requests. Render it as an artifact where the client supports it; otherwise save it as a file and give its location.
+- Suggested format: **interactive** (the user can still pick another in the recipe's step 3): one self-contained HTML file with no external requests. Render it as an artifact where the client supports it; otherwise save it as a file and give its location.
 - A header with role, company, date and number of interviewers, and a tab or selector for each interviewer plus an **Overview** tab.
 - **Overview tab:** the facet coverage map, a table with one row per facet (ID and name) and one column per interviewer.
 - **Each interviewer tab:** the cluster name and facets, then the questions in order. Each question has its follow-ups beneath it, a checkbox to mark it asked, and a notes field.

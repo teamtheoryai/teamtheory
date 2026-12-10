@@ -31,7 +31,7 @@ The 360 interview notes are **required**. Read each set of notes in full.
 
 ## Output format
 
-- A document artifact.
+- A document, in the format chosen in the recipe's step 3 (suggested: Claude Doc or Markdown).
 - Header block: leader, role, company, audience, date, the inputs used.
 - The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Quotes verbatim, attributed by name only where the workflow's context check allows it.

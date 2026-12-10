@@ -34,7 +34,7 @@ The portfolio tools are available only to owners of firms with Portfolio Talent 
 
 ## Output format
 
-- An **interactive dashboard artifact**: one self-contained HTML file with no external requests, data embedded. Render it as an artifact where the client supports it; otherwise save it as a file and give its location.
+- Suggested format: **interactive dashboard** (the user can still pick another in the recipe's step 3): one self-contained HTML file with no external requests, data embedded. Render it as an artifact where the client supports it; otherwise save it as a file and give its location.
 - Header: firm, companies covered, the review cycle shown, date generated.
 - A row of headline figures from `get_portfolio_summary` (for example executives rated, at retention risk, seats without a successor), each with its count and the cycle.
 - A **heat map**: companies as rows, the firm's metrics as columns, one cell per value, colored by the metric's scale.

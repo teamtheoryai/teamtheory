@@ -35,7 +35,7 @@ The target and the interview transcripts are **required**.
 
 ## Output format
 
-- A document artifact, one page, written for a deal partner.
+- A document, in the format chosen in the recipe's step 3 (suggested: Claude Doc or Markdown), one page, written for a deal partner.
 - Header block: candidate, role, company, date, the inputs used.
 - The sections, labels, numbering and tables the workflow specifies, in its order. Where this list and the workflow disagree, the workflow wins.
 - Each claim about the candidate carries its source in brackets: the document or call, and the timestamp or page where it has one.

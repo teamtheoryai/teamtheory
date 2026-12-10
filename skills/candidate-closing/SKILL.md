@@ -31,7 +31,7 @@ Ask the workflow's clarifying questions on the candidate's motivations and conce
 
 ## Output format
 
-- A document artifact.
+- A document, in the format chosen in the recipe's step 3 (suggested: Claude Doc or Markdown).
 - Header block: candidate, role, date, the inputs used.
 - The sections the workflow specifies, in its order.
 - A table of actions: who, what, by when.
